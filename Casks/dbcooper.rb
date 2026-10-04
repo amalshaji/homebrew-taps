@@ -1,6 +1,6 @@
 cask "dbcooper" do
-  version "0.0.69"
-  sha256 "5e6b4460b8d7ad2e0eeeb1949f2726b72b36e0e107181c54f66ed9158494e2a0"
+  version "0.0.70"
+  sha256 "f81ce97d575168a403ee1bd9d8e4f5b7b7b51ddf2adcb8804c45e54672bdc69e"
 
   url "https://github.com/amalshaji/dbcooper/releases/download/v#{version}/DBcooper_#{version}_aarch64.dmg"
   name "DBcooper"
