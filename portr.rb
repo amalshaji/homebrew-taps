@@ -5,20 +5,20 @@
 class Portr < Formula
   desc ""
   homepage "https://github.com/amalshaji/portr"
-  version "2.2.0"
+  version "2.2.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/amalshaji/portr/releases/download/v2.2.0/portr_2.2.0_Darwin_x86_64.zip"
-      sha256 "7d7d683a560351f975da9086a466fdf9484258f903f14aabc038d5562d26d0ff"
+      url "https://github.com/amalshaji/portr/releases/download/v2.2.1/portr_2.2.1_Darwin_x86_64.zip"
+      sha256 "2d08afe437cf69f9b1b9573b2e33412fccf580babd79de20246a4cc5b23ef899"
 
       define_method(:install) do
         bin.install "portr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/amalshaji/portr/releases/download/v2.2.0/portr_2.2.0_Darwin_arm64.zip"
-      sha256 "aa29d6a13782936abd5a0d704bfe9dac2b6d9debfdc93a08de1e75ca762385bd"
+      url "https://github.com/amalshaji/portr/releases/download/v2.2.1/portr_2.2.1_Darwin_arm64.zip"
+      sha256 "0b677d1ffc7acfd02a197acd711c96ccbbaa94ef7da4672a9d83961fd716a6bc"
 
       define_method(:install) do
         bin.install "portr"
@@ -28,15 +28,15 @@ class Portr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amalshaji/portr/releases/download/v2.2.0/portr_2.2.0_Linux_x86_64.zip"
-      sha256 "0d1e03ad9d7a659f57afcab24ba4a4188c412ff3b86c7d52f825ce22b9a80abd"
+      url "https://github.com/amalshaji/portr/releases/download/v2.2.1/portr_2.2.1_Linux_x86_64.zip"
+      sha256 "405c35623d9ca0ed3f4b1be440e1b660b97e834bad46115d5763888bf06fd6ef"
       define_method(:install) do
         bin.install "portr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amalshaji/portr/releases/download/v2.2.0/portr_2.2.0_Linux_arm64.zip"
-      sha256 "ffbc70cf8e3a1c56c7c4bb1be49677789a0d7ff848c70b3e1fd4c6618440b5aa"
+      url "https://github.com/amalshaji/portr/releases/download/v2.2.1/portr_2.2.1_Linux_arm64.zip"
+      sha256 "0ae76c41be02562bc3c17cff552cb70d09b3d66f078cea5b0e8cd6b92ab05e8d"
       define_method(:install) do
         bin.install "portr"
       end
